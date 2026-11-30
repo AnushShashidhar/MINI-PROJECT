@@ -1,0 +1,34 @@
+AI-POWERED STUDENT PERFORMANCE ANALYTICS
+============================================
+
+DATASET SUMMARY
+n_students: 2392
+mean_gpa: 1.9061863027265407
+gpa_sample_variance: 0.8375101754746491
+mean_study_hours_weekly: 9.771991919431738
+mean_absences: 14.54138795986622
+study_time_gpa_correlation: 0.17927512685608823
+study_time_gpa_p_value: 1.000201125924505e-18
+absences_gpa_correlation: -0.9193135764208645
+absences_gpa_p_value: 0.0
+
+REGRESSION EVALUATION
+slope: 0.03125081011912535
+intercept: 1.5964706415347971
+r2: 0.007480506788430263
+mae: 0.7625682386160145
+rmse: 0.9059507376224073
+test_records: 479
+
+EXPERIMENTAL SCREENING COUNTS
+High: 848
+Lower: 784
+Medium: 760
+
+GENERATED CHARTS
+/mnt/data/Student_Performance_Analytics/output/gpa_distribution.png
+/mnt/data/Student_Performance_Analytics/output/study_time_vs_gpa.png
+/mnt/data/Student_Performance_Analytics/output/absences_vs_gpa.png
+
+AI ANALYSIS
+AI analysis was not run.
